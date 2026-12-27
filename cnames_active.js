@@ -2734,7 +2734,7 @@ var cnames_active = {
   "que": "seatwork.github.io/que.js",
   "querybuilder": "mistic100.github.io/jQuery-QueryBuilder", // noCF? (don´t add this in a new PR)
   "quick": "d7b7ae5e1e-hosting.gitbook.io", // noCF
-  "qplay": "nevisbaez34-creator.github.io",
+  "qplay": "nevisbaez34-creator.github.io/qplay-site/",
   "quick-crud": "kingrayhan.github.io/quick-crud",
   "quickctx": "nico-barbieri.github.io/QuickCTX",
   "quickdb": "plexidev.github.io/quick.db-docs",
